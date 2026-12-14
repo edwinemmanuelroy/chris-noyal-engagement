@@ -2,8 +2,8 @@
 
 A single-page, mobile-first engagement invitation in ivory and sage green.
 
-**Engagement:** Saturday, 26 December 2026, 4:00 PM, St. George Forane Church, Vazhakulam
-**Reception:** St. George Parish Hall, following the ceremony
+**Engagement:** Saturday, 26 December 2026, 4:30 PM, St. George Forane Church, Vazhakulam
+**Reception:** 6:30 PM, St. George Parish Hall, Vazhakulam
 
 ## What's inside
 
